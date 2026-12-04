@@ -22,11 +22,15 @@
     <tr>
       <td width="50%" valign="top">
         <h4 align="center">🔨 Currently Working On</h4>
-        <p>Building open-source software and linux utilities.</p>
+        <p><b>Active Repository:</b> <a href="https://github.com/Algorift169/voidchat"><b>voidchat</b></a></p>
+        <p><i>No description provided.</i></p>
       </td>
       <td width="50%" valign="top">
         <h4 align="center">🚀 Recent Projects</h4>
         <ul>
+          <li><a href="https://github.com/Algorift169/voidchat"><b>voidchat</b></a> - No description provided. (<code>JavaScript</code>)</li>
+          <li><a href="https://github.com/Algorift169/MeshDrop"><b>MeshDrop</b></a> - An Offline Communicating System (<code>Java</code>)</li>
+          <li><a href="https://github.com/Algorift169/code-vision"><b>code-vision</b></a> - A code/algorithm visualizer. (<code>Python</code>)</li>
         </ul>
       </td>
     </tr>
