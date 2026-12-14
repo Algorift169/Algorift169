@@ -29,8 +29,8 @@
         <h4 align="center">🚀 Recent Projects</h4>
         <ul>
           <li><a href="https://github.com/Algorift169/Computational-Chemistry"><b>Computational-Chemistry</b></a> - This project demonstrates a molecular dynamics simulation using the Lennard-Jones potential to model atomic interactions. It initializes atoms randomly, computes forces, updates positions, and tracks energy over time — offering a simplified yet powerful insight into computational chemistry principles (<code>JavaScript</code>)</li>
-          <li><a href="https://github.com/Algorift169/voidchat"><b>voidchat</b></a> - No description provided. (<code>JavaScript</code>)</li>
           <li><a href="https://github.com/Algorift169/cachyOS"><b>cachyOS</b></a> - An OS you wont use but we made it anyway (<code>C</code>)</li>
+          <li><a href="https://github.com/Algorift169/MeshDrop"><b>MeshDrop</b></a> - An Offline Communicating System (<code>Java</code>)</li>
         </ul>
       </td>
     </tr>
