@@ -22,15 +22,11 @@
     <tr>
       <td width="50%" valign="top">
         <h4 align="center">🔨 Currently Working On</h4>
-        <p><b>Active Repository:</b> <a href="https://github.com/Algorift169/code-vision"><b>code-vision</b></a></p>
-        <p><i>A code/algorithm visualizer.</i></p>
+        <p>Building open-source software and linux utilities.</p>
       </td>
       <td width="50%" valign="top">
         <h4 align="center">🚀 Recent Projects</h4>
         <ul>
-          <li><a href="https://github.com/Algorift169/code-vision"><b>code-vision</b></a> - A code/algorithm visualizer. (<code>Python</code>)</li>
-          <li><a href="https://github.com/Algorift169/Computational-Chemistry"><b>Computational-Chemistry</b></a> - This project demonstrates a molecular dynamics simulation using the Lennard-Jones potential to model atomic interactions. It initializes atoms randomly, computes forces, updates positions, and tracks energy over time — offering a simplified yet powerful insight into computational chemistry principles (<code>JavaScript</code>)</li>
-          <li><a href="https://github.com/Algorift169/cachyOS"><b>cachyOS</b></a> - An OS you wont use but we made it anyway (<code>C</code>)</li>
         </ul>
       </td>
     </tr>
